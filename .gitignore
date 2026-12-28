@@ -1,0 +1,5 @@
+# Laravel application lives in its own repository
+/yureo_src/
+
+# Local environment
+.env
